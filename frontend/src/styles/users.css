@@ -1,0 +1,20 @@
+.users-table {
+    width: 100%;
+    margin-top: 20px;
+    border-collapse: collapse;
+}
+
+.users-table th,
+.users-table td {
+    padding: 12px;
+    border-bottom: 1px solid #1f2937;
+    color: #e5e7eb;
+}
+
+.active {
+    color: #22c55e;
+}
+
+.inactive {
+    color: #ef4444;
+}
